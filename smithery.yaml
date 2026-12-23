@@ -1,0 +1,18 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required: []
+    properties:
+      siteintelApiKey:
+        type: string
+        title: SiteIntel API Key
+        description: Your SiteIntel API key (si_live_...). Claim 20 free credits instantly at https://siteintel-cloud-api.viralradar-cloud-api.workers.dev
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['dist/index.js'],
+      env: config.siteintelApiKey ? { SITEINTEL_API_KEY: config.siteintelApiKey } : {}
+    })
+  exampleConfig:
+    siteintelApiKey: si_live_example_20_free_credits

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.viralradar-ai/siteintel-mcp",
+  "title": "SiteIntel MCP",
+  "description": "LLM-ready webpage Markdown reader, 55+ tech-stack X-Ray, SEO/Security/DNS audit, and B2B lead/sitemap extractor — starting at $1.50.",
+  "repository": {
+    "url": "https://github.com/viralradar-ai/siteintel-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/viralradar-ai/siteintel-mcp:0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "SITEINTEL_API_KEY",
+          "description": "Your SiteIntel API Key (claim 20 free credits at https://siteintel-cloud-api.viralradar-cloud-api.workers.dev)",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

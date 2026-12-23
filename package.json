@@ -1,0 +1,50 @@
+{
+  "name": "siteintel-mcp",
+  "version": "0.1.0",
+  "description": "MCP Server, CLI & Agent Skill for LLM-ready webpage Markdown reading, 55+ tech-stack X-Ray, SEO/Security/DNS auditing, and B2B lead & sitemap extraction — starting at $1.50.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "siteintel-mcp": "./dist/index.js",
+    "siteintel": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "skill",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agent-skill",
+    "web-scraper",
+    "markdown-reader",
+    "tech-stack",
+    "builtwith-alternative",
+    "firecrawl-alternative",
+    "seo-audit",
+    "lead-generation",
+    "claude-code",
+    "cursor"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/viralradar-ai/siteintel-mcp.git"
+  },
+  "homepage": "https://github.com/viralradar-ai/siteintel-mcp#readme",
+  "mcpName": "io.github.viralradar-ai/siteintel-mcp"
+}
