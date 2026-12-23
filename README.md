@@ -3,6 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![MCP Compatible](https://img.shields.io/badge/MCP-Claude%20%7C%20Cursor%20%7C%20Windsurf-blue.svg)](https://modelcontextprotocol.io)
 [![Live API](https://img.shields.io/badge/Cloud%20API-Online%2024%2F7-brightgreen)](https://siteintel-cloud-api.viralradar-cloud-api.workers.dev)
+[![viralradar-ai/siteintel-mcp MCP server](https://glama.ai/mcp/servers/viralradar-ai/siteintel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/viralradar-ai/siteintel-mcp)
 [![Pricing](https://img.shields.io/badge/Micro%20Pack-%241.50%20%2F%20200%20credits-brightgreen.svg)](#pricing)
 
 Give **Claude Desktop, Claude Code, Cursor, Windsurf, and Antigravity** instant access to clean LLM-ready webpage Markdown, 55+ tech-stack detection, real DNS/Email infrastructure (MX, SPF, DMARC, SaaS TXT verifications), SEO & Security audits, and public lead + sitemap extraction — **starting at $1.50 one-time** (no $99/mo subscriptions).
@@ -78,6 +79,16 @@ npx -y github:viralradar-ai/siteintel-mcp leads https://linear.app
 npx -y github:viralradar-ai/siteintel-mcp compare https://vercel.com https://netlify.com
 npx -y github:viralradar-ai/siteintel-mcp credits
 ```
+
+---
+
+## 🔍 Glama MCP Directory & Online Inspector
+
+Inspect all 5 MCP tool schemas and test **SiteIntel MCP** directly in your browser on **[Glama (`glama.ai/mcp/servers/viralradar-ai/siteintel-mcp`)](https://glama.ai/mcp/servers/viralradar-ai/siteintel-mcp)**:
+
+<a href="https://glama.ai/mcp/servers/viralradar-ai/siteintel-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/viralradar-ai/siteintel-mcp/badges/card.svg" alt="SiteIntel MCP server" />
+</a>
 
 ---
 
